@@ -640,5 +640,5 @@ button { font: inherit; color: inherit; }
 @media (max-width: 420px) {
   .topbar .logo { flex-direction: column; align-items: center; gap: 4px; }
   .topbar .logo .logo-mark { height: 20px; }
-  .topbar .logo .logo-word { height: 10px; }
+  .topbar .logo .logo-word { height: 15px; }
 }
