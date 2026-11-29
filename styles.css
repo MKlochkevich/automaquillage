@@ -636,8 +636,9 @@ button { font: inherit; color: inherit; }
   .faq summary { padding-top: 20px; padding-bottom: 20px; }
 }
 
-/* narrow phones: three language buttons + the wordmark don't fit — keep the car mark only */
+/* narrow phones: the wordmark goes under the car mark (stacked, like the full logo) so it fits next to 3 language buttons */
 @media (max-width: 420px) {
-  .topbar .logo .logo-word { display: none; }
-  .topbar .logo .logo-mark { height: 24px; }
+  .topbar .logo { flex-direction: column; align-items: center; gap: 4px; }
+  .topbar .logo .logo-mark { height: 20px; }
+  .topbar .logo .logo-word { height: 10px; }
 }
