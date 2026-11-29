@@ -168,14 +168,154 @@ const DE = {
   "map.route": "Route",
 };
 
+/* ---- Portuguese texts (European Portuguese — most Portuguese speakers in Switzerland come from Portugal) ---- */
+const PT = {
+  "nav.cta": "Orçamento grátis",
+  "s1.eyebrow": "Estofador automóvel · Feito à mão na Suíça",
+  "s1.l1": "Traga-o",
+  "s1.l2": "gasto.",
+  "s1.sub": "Forro do tejadilho a cair, bancos gastos, volante danificado — nós tratamos disso.",
+  "s2.l1": "Deslize",
+  "s2.l2": "para restaurar.",
+  "s2.sub": "A mesma peça. Antes / depois. A nossa oficina.",
+  "s3.l1": "Veja",
+  "s3.l2": "de perto.",
+  "s3.sub": "Alcantara esticada ao milímetro, cada aresta dobrada à mão.",
+  "s4.l1": "Zero vincos.",
+  "s4.l2": "Zero bolhas.",
+  "s4.sub": "Pilares, palas de sol, pegas — peça a peça.",
+  "s5.l1": "Como novo.",
+  "s5.l2": "Sem trocar de carro.",
+  "s5.sub": "Orçamento grátis em 24 h. Preço fixo, sem surpresas.",
+  "cta.quote": "Pedir orçamento grátis",
+  "hint": "Deslize",
+  "bk.eyebrow": "1 minuto · grátis · sem compromisso",
+  "bk.l1": "O seu interior.",
+  "bk.l2": "O seu orçamento.",
+  "bk.t1": "Resposta em menos de 24 h",
+  "bk.t2": "Preço fixo antes de começar",
+  "bk.t3": "Todas as marcas — carros e motas",
+  "bk.t4": "−15 % em cada elemento adicional",
+  "bk.step": "Passo",
+  "bk.title": "Peça o seu orçamento.",
+  "f.q1": "O que quer renovar?",
+  "sv.headliner": "Forro do tejadilho",
+  "sv.seats": "Bancos",
+  "sv.doors": "Painéis das portas",
+  "sv.wheel": "Volante",
+  "sv.mats": "Tapetes EVA",
+  "sv.moto": "Banco de mota",
+  "err.service": "Escolha pelo menos um elemento.",
+  "f.q2": "O seu veículo",
+  "f.car": "Marca e modelo",
+  "f.car.ph": "ex. VW Golf 7, BMW X5…",
+  "f.material": "Material pretendido",
+  "m.leather": "Pele",
+  "m.faux": "Pele sintética",
+  "m.advice": "Aconselhem-me",
+  "err.car": "Indique o seu veículo.",
+  "f.q3": "Como o contactamos?",
+  "f.name": "Nome",
+  "f.name.ph": "Marco",
+  "f.phone": "Telefone",
+  "f.call": "Chamada",
+  "err.contact": "Indique o seu nome e um número válido.",
+  "done.title": "Obrigado,",
+  "done.text": "Respondemos em 24 h com um preço fixo. Para ser mais rápido, envie-nos fotos do interior.",
+  "done.wa": "Enviar fotos pelo WhatsApp",
+  "done.fail": "Envie-nos o seu pedido pelo WhatsApp, respondemos rapidamente.",
+  "done.wa.fail": "Enviar o pedido pelo WhatsApp",
+  "f.back": "Voltar",
+  "f.next": "Continuar",
+  "f.submit": "Confirmar pedido",
+  "f.legal": "Grátis e sem compromisso. Os seus dados servem apenas para lhe responder.",
+  "r.eyebrow": "Os nossos trabalhos",
+  "r.l1": "Antes.",
+  "r.l2": "Depois.",
+  "r.c1": "Forro do tejadilho · Alcantara preta",
+  "r.c2": "Bancos dianteiros · pele cinzenta",
+  "r.c3": "Banco · pele sintética preta",
+  "r.c4": "Banco de mota · como novo",
+  "at.eyebrow": "A oficina",
+  "at.l1": "Feito à mão.",
+  "at.l2": "Peça a peça.",
+  "at.lead": "Desmontagem, corte, colagem e montagem: tudo na nossa oficina, sem subcontratação.",
+  "sv.eyebrow": "O que fazemos",
+  "sv.l1": "Todo o habitáculo.",
+  "sv.l2": "Uma só oficina.",
+  "sv.headliner.d": "O tecido descola e cai? Substituição completa em Alcantara ou tecido de origem.",
+  "sv.seats.d": "Revestimento em pele, Alcantara ou pele sintética. Costuras e perfurações à medida.",
+  "sv.doors.d": "A condizer com os bancos, para um interior coerente.",
+  "sv.wheel.d": "Revestimento em pele ou Alcantara, linha na cor à sua escolha.",
+  "sv.mats.d": "À medida do seu modelo. Impermeáveis, fáceis de limpar, várias cores.",
+  "sv.moto.d": "Revestimento do banco, costuras e conforto à medida.",
+  "sv.ask": "Pedir preço →",
+  "st.eyebrow": "Como funciona",
+  "st.l1": "Três passos.",
+  "st.l2": "Zero stress.",
+  "st.1": "Envie uma foto",
+  "st.1.d": "Pelo formulário ou WhatsApp, com a marca e o modelo.",
+  "st.2": "Receba o orçamento",
+  "st.2.d": "Preço fixo e data, em menos de 24 h.",
+  "st.3": "Leve o seu carro",
+  "st.3.d": "Um interior como novo, pronto a rodar.",
+  "fq.eyebrow": "Perguntas frequentes",
+  "fq.1": "Quanto custa?",
+  "fq.1.a": "Depende do modelo e do material. Envie uma foto: orçamento grátis com preço fixo, sem surpresas.",
+  "fq.2": "Quanto tempo demora?",
+  "fq.2.a": "Depende do trabalho. Indicamos o prazo exato com o orçamento.",
+  "fq.3": "Que materiais propõem?",
+  "fq.3.a": "Alcantara, pele, pele sintética e tecido de origem. Grande escolha de cores e costuras.",
+  "fq.4": "Trabalham com todas as marcas?",
+  "fq.4.a": "Sim: citadinos, SUV, comerciais, carros de luxo e clássicos — e motas.",
+  "fq.5": "Há desconto para vários elementos?",
+  "fq.5.a": "Sim. O primeiro elemento ao preço normal, cada elemento adicional tem −15 % — por exemplo volante + painéis das portas, ou forro do tejadilho + bancos.",
+  "promo.pill": "em cada elemento adicional",
+  "cb.title": "Mais elementos, menos custo.",
+  "cb.text": "Volante + painéis das portas, forro do tejadilho + bancos… O primeiro elemento ao preço normal, cada elemento adicional −15 %.",
+  "cb.cta": "Compor o meu orçamento",
+  "fn.l1": "Pronto para",
+  "fn.l2": "voltar a entrar?",
+  "ft.tag": "Estofador automóvel premium · feito à mão na Suíça.",
+  "social.title": "Siga os nossos trabalhos",
+  "wc.eyebrow": "Configurador de volante",
+  "wc.l1": "O seu volante.",
+  "wc.l2": "As suas cores.",
+  "wc.lead": "Escolha a marca e um modelo e combine os acabamentos: em cima e em baixo de um volante, as laterais de outro.",
+  "wc.origin": "Cores de origem",
+  "wc.tb": "Em cima & em baixo",
+  "wc.sides": "Laterais — zonas de pega",
+  "wc.mark": "Marca das 12 h",
+  "wc.stitch": "Costuras",
+  "wc.fixed": "preço fixo",
+  "wc.combo": "−15 % em cada elemento adicional (bancos, forro do tejadilho…)",
+  "wc.cta": "Encomendar este volante",
+  "wc.note": "Renovamos o seu volante de origem. As marcas e logótipos pertencem aos seus proprietários; a Automaquillage não está afiliada a nenhum fabricante. Imagem indicativa.",
+  "mat.eyebrow": "Materiais",
+  "mat.l1": "Escolha",
+  "mat.l2": "o seu material.",
+  "mat.lead": "Componha o seu interior: material, cor e linha. Os verdadeiros mostruários esperam por si na oficina.",
+  "mat.note": "Cores indicativas — mais tons disponíveis na oficina.",
+  "mat.color": "Cor",
+  "mat.thread": "Cor da linha",
+  "mat.cta": "Orçamento com esta escolha",
+  "mat.seat": "Banco",
+  "mat.wheel": "Volante",
+  "map.eyebrow": "Acesso",
+  "map.l1": "A oficina.",
+  "map.l2": "No coração da Broye.",
+  "map.hours": "Com marcação",
+  "map.route": "Itinerário",
+};
+
 /* nearby towns shown on the map (distance is computed, straight line) */
 const TOWNS = [
-  { fr: "Fribourg", de: "Freiburg", lat: 46.8065, lng: 7.1619 },
-  { fr: "Neuchâtel", de: "Neuenburg", lat: 46.9900, lng: 6.9293 },
-  { fr: "Berne", de: "Bern", lat: 46.9480, lng: 7.4474 },
-  { fr: "Yverdon", de: "Yverdon", lat: 46.7785, lng: 6.6411 },
-  { fr: "Payerne", de: "Peterlingen", lat: 46.8219, lng: 6.9383 },
-  { fr: "Morat", de: "Murten", lat: 46.9282, lng: 7.1173 },
+  { fr: "Fribourg", de: "Freiburg", pt: "Friburgo", lat: 46.8065, lng: 7.1619 },
+  { fr: "Neuchâtel", de: "Neuenburg", pt: "Neuchâtel", lat: 46.9900, lng: 6.9293 },
+  { fr: "Berne", de: "Bern", pt: "Berna", lat: 46.9480, lng: 7.4474 },
+  { fr: "Yverdon", de: "Yverdon", pt: "Yverdon", lat: 46.7785, lng: 6.6411 },
+  { fr: "Payerne", de: "Peterlingen", pt: "Payerne", lat: 46.8219, lng: 6.9383 },
+  { fr: "Morat", de: "Murten", pt: "Morat", lat: 46.9282, lng: 7.1173 },
 ];
 
 /* Texts built in JS (messages, summary chips) */
@@ -210,6 +350,21 @@ const JS_TEXT = {
     doneCombo: "✓ Kombi-Rabatt −{p} % × {n} in Ihrer Offerte berücksichtigt",
     waCombo: "Kombi-Rabatt",
   },
+  pt: {
+    title: "Automaquillage.ch — Estofador automóvel · Luxury Interiors",
+    waHello: "Olá Automaquillage! Gostaria de um orçamento para o interior do meu veículo.",
+    waLead: "Olá Automaquillage! Pedido de orçamento:",
+    services: "Trabalhos", car: "Veículo", material: "Material", name: "Nome", phone: "Tel.", contact: "Contacto",
+    alcantara: "Alcantara", leather: "Pele", faux: "Pele sintética", advice: "Aconselhamento",
+    whatsapp: "WhatsApp", call: "Chamada", sms: "SMS",
+    km: "km", pin: "Automaquillage · Oficina", finish: "Acabamento",
+    comboNone: "Combine vários elementos: <b>−{p} %</b> em cada elemento adicional.",
+    comboOne: "Adicione um 2.º elemento e poupe <b>{p} %</b> nele.",
+    comboMany1: "Desconto combinado: <b>−{p} %</b> em 1 elemento adicional.",
+    comboMany: "Desconto combinado: <b>−{p} %</b> em {n} elementos adicionais.",
+    doneCombo: "✓ Desconto combinado −{p} % × {n} incluído no seu orçamento",
+    waCombo: "Desconto combinado",
+  },
 };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -230,12 +385,14 @@ FR["done.wa.fail"] = "Envoyer ma demande sur WhatsApp";
 DE["done.fail"] = "Senden Sie uns Ihre Anfrage per WhatsApp, wir antworten schnell.";
 DE["done.wa.fail"] = "Anfrage per WhatsApp senden";
 
+const LANGS = ["fr", "de", "pt"];
+const DICTS = { de: DE, pt: PT };
 let lang = "fr";
-const t = (key) => (lang === "de" ? DE[key] ?? FR[key] : FR[key]) ?? key;
+const t = (key) => DICTS[lang]?.[key] ?? FR[key] ?? key;
 const tj = (key) => JS_TEXT[lang][key] ?? key;
 
 function setLang(next) {
-  lang = next === "de" ? "de" : "fr";
+  lang = LANGS.includes(next) ? next : "fr";
   document.documentElement.lang = lang;
   document.title = tj("title");
   $$("[data-i18n]").forEach((el) => (el.innerHTML = t(el.dataset.i18n)));
@@ -257,9 +414,10 @@ function setLang(next) {
 
 function detectLang() {
   const q = new URLSearchParams(location.search).get("lang");
-  if (q === "fr" || q === "de") return q;
-  try { const s = localStorage.getItem("lang"); if (s) return s; } catch (e) {}
-  return (navigator.language || "").toLowerCase().startsWith("de") ? "de" : "fr";
+  if (LANGS.includes(q)) return q;
+  try { const s = localStorage.getItem("lang"); if (LANGS.includes(s)) return s; } catch (e) {}
+  const nav = (navigator.language || "").slice(0, 2).toLowerCase();
+  return LANGS.includes(nav) ? nav : "fr";
 }
 
 $$(".lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
@@ -375,42 +533,47 @@ new IntersectionObserver(([e], obs) => { if (e.isIntersecting) { obs.disconnect(
    Materials configurator: grayscale texture × chosen colour + stitch overlay
    ========================================================= */
 const COLORS = {
-  noir: { hex: "#1c1c1e", fr: "Noir", de: "Schwarz" },
-  anthracite: { hex: "#3b3c40", fr: "Anthracite", de: "Anthrazit" },
-  gris: { hex: "#7b7d80", fr: "Gris", de: "Grau" },
-  beige: { hex: "#c8b293", fr: "Beige", de: "Beige" },
-  creme: { hex: "#e7dcc8", fr: "Crème", de: "Creme" },
-  cognac: { hex: "#8a4b24", fr: "Cognac", de: "Cognac" },
-  marron: { hex: "#4a2d21", fr: "Marron", de: "Braun" },
-  bordeaux: { hex: "#5b1a25", fr: "Bordeaux", de: "Bordeaux" },
-  rouge: { hex: "#9b1d22", fr: "Rouge", de: "Rot" },
-  bleu: { hex: "#1e2a46", fr: "Bleu nuit", de: "Nachtblau" },
+  noir: { hex: "#1c1c1e", fr: "Noir", de: "Schwarz", pt: "Preto" },
+  anthracite: { hex: "#3b3c40", fr: "Anthracite", de: "Anthrazit", pt: "Antracite" },
+  gris: { hex: "#7b7d80", fr: "Gris", de: "Grau", pt: "Cinzento" },
+  beige: { hex: "#c8b293", fr: "Beige", de: "Beige", pt: "Bege" },
+  creme: { hex: "#e7dcc8", fr: "Crème", de: "Creme", pt: "Creme" },
+  cognac: { hex: "#8a4b24", fr: "Cognac", de: "Cognac", pt: "Conhaque" },
+  marron: { hex: "#4a2d21", fr: "Marron", de: "Braun", pt: "Castanho" },
+  bordeaux: { hex: "#5b1a25", fr: "Bordeaux", de: "Bordeaux", pt: "Bordéus" },
+  rouge: { hex: "#9b1d22", fr: "Rouge", de: "Rot", pt: "Vermelho" },
+  bleu: { hex: "#1e2a46", fr: "Bleu nuit", de: "Nachtblau", pt: "Azul-noite" },
 };
 const THREADS = {
-  match: { hex: null, fr: "assorti", de: "passend" },
-  rouge: { hex: "#d0312d", fr: "rouge", de: "rot" },
-  blanc: { hex: "#f2f2f2", fr: "blanc", de: "weiss" },
-  gris: { hex: "#9a9a9a", fr: "gris", de: "grau" },
-  jaune: { hex: "#f2c230", fr: "jaune", de: "gelb" },
-  bleu: { hex: "#2f6fd6", fr: "bleu", de: "blau" },
-  orange: { hex: "#ef7d22", fr: "orange", de: "orange" },
+  match: { hex: null, fr: "assorti", de: "passend", pt: "a condizer" },
+  rouge: { hex: "#d0312d", fr: "rouge", de: "rot", pt: "vermelha" },
+  blanc: { hex: "#f2f2f2", fr: "blanc", de: "weiss", pt: "branca" },
+  gris: { hex: "#9a9a9a", fr: "gris", de: "grau", pt: "cinzenta" },
+  jaune: { hex: "#f2c230", fr: "jaune", de: "gelb", pt: "amarela" },
+  bleu: { hex: "#2f6fd6", fr: "bleu", de: "blau", pt: "azul" },
+  orange: { hex: "#ef7d22", fr: "orange", de: "orange", pt: "laranja" },
 };
 const MATS = [
   { id: "alcantara", form: "alcantara", colors: ["noir", "anthracite", "gris", "bleu", "bordeaux", "rouge", "cognac"],
     fr: { name: "Alcantara", desc: "Microfibre italienne au toucher daim. Ne glisse pas, ne chauffe pas au soleil, look sportif et premium.", tags: ["Toucher daim", "Antidérapant", "Look sport"] },
-    de: { name: "Alcantara", desc: "Italienische Mikrofaser mit Wildleder-Haptik. Rutschfest, heizt sich in der Sonne nicht auf, sportlich-edler Look.", tags: ["Wildleder-Haptik", "Rutschfest", "Sportlich"] } },
+    de: { name: "Alcantara", desc: "Italienische Mikrofaser mit Wildleder-Haptik. Rutschfest, heizt sich in der Sonne nicht auf, sportlich-edler Look.", tags: ["Wildleder-Haptik", "Rutschfest", "Sportlich"] },
+    pt: { name: "Alcantara", desc: "Microfibra italiana com toque de camurça. Não escorrega, não aquece ao sol, visual desportivo e premium.", tags: ["Toque de camurça", "Antiderrapante", "Visual desportivo"] } },
   { id: "nappa", form: "leather", colors: ["noir", "cognac", "marron", "beige", "creme", "gris", "rouge", "bleu"],
     fr: { name: "Cuir nappa", desc: "Cuir lisse et souple, le grand classique du haut de gamme. Agréable au toucher, facile à entretenir.", tags: ["Souple", "Durable", "Classique"] },
-    de: { name: "Nappaleder", desc: "Glattes, weiches Leder — der Premium-Klassiker. Angenehme Haptik, pflegeleicht.", tags: ["Weich", "Langlebig", "Klassisch"] } },
+    de: { name: "Nappaleder", desc: "Glattes, weiches Leder — der Premium-Klassiker. Angenehme Haptik, pflegeleicht.", tags: ["Weich", "Langlebig", "Klassisch"] },
+    pt: { name: "Pele napa", desc: "Pele lisa e macia, o grande clássico de gama alta. Agradável ao toque, fácil de manter.", tags: ["Macia", "Durável", "Clássica"] } },
   { id: "perforated", form: "leather", colors: ["noir", "gris", "cognac", "beige", "rouge"],
     fr: { name: "Cuir perforé", desc: "Cuir microperforé sur l'insert central : respirant en été, idéal avec sièges chauffants ou ventilés.", tags: ["Respirant", "Sport", "Sièges ventilés"] },
-    de: { name: "Lochleder", desc: "Mikroperforiertes Leder in der Sitzmitte: atmungsaktiv im Sommer, ideal mit Sitzheizung oder -belüftung.", tags: ["Atmungsaktiv", "Sportlich", "Belüftete Sitze"] } },
+    de: { name: "Lochleder", desc: "Mikroperforiertes Leder in der Sitzmitte: atmungsaktiv im Sommer, ideal mit Sitzheizung oder -belüftung.", tags: ["Atmungsaktiv", "Sportlich", "Belüftete Sitze"] },
+    pt: { name: "Pele perfurada", desc: "Pele microperfurada no centro do banco: respirável no verão, ideal com bancos aquecidos ou ventilados.", tags: ["Respirável", "Desportiva", "Bancos ventilados"] } },
   { id: "quilted", form: "leather", colors: ["noir", "cognac", "creme", "bordeaux", "bleu"],
     fr: { name: "Cuir matelassé", desc: "Surpiqûres en losanges, la signature des intérieurs de luxe. Le fil de couleur fait toute la différence.", tags: ["Losanges", "Luxe", "Sur mesure"] },
-    de: { name: "Rautenleder", desc: "Rautensteppung — das Markenzeichen luxuriöser Innenräume. Die Nahtfarbe macht den Unterschied.", tags: ["Rautenmuster", "Luxus", "Massarbeit"] } },
+    de: { name: "Rautenleder", desc: "Rautensteppung — das Markenzeichen luxuriöser Innenräume. Die Nahtfarbe macht den Unterschied.", tags: ["Rautenmuster", "Luxus", "Massarbeit"] },
+    pt: { name: "Pele acolchoada", desc: "Pespontos em losango, a assinatura dos interiores de luxo. A cor da linha faz toda a diferença.", tags: ["Losangos", "Luxo", "À medida"] } },
   { id: "faux", form: "faux", colors: ["noir", "gris", "beige", "marron", "rouge"],
     fr: { name: "Similicuir", desc: "L'aspect du cuir à prix doux. Résistant et imperméable, parfait pour les utilitaires et un usage intensif.", tags: ["Prix doux", "Imperméable", "Robuste"] },
-    de: { name: "Kunstleder", desc: "Leder-Optik zum fairen Preis. Robust und wasserdicht, ideal für Nutzfahrzeuge und intensive Nutzung.", tags: ["Günstig", "Wasserdicht", "Robust"] } },
+    de: { name: "Kunstleder", desc: "Leder-Optik zum fairen Preis. Robust und wasserdicht, ideal für Nutzfahrzeuge und intensive Nutzung.", tags: ["Günstig", "Wasserdicht", "Robust"] },
+    pt: { name: "Pele sintética", desc: "O aspeto da pele a preço acessível. Resistente e impermeável, perfeita para comerciais e uso intensivo.", tags: ["Preço acessível", "Impermeável", "Robusta"] } },
 ];
 // how each material looks: base texture, how glossy it is, whether it exists for steering wheels
 const MAT_LOOK = {
@@ -421,8 +584,8 @@ const MAT_LOOK = {
   faux: { tex: "faux", sheen: 0.52, wheel: true },
 };
 const OBJECTS = {
-  seat: { fr: "Siège", de: "Sitz", service: "seats" },
-  wheel: { fr: "Volant", de: "Lenkrad", service: "wheel" },
+  seat: { fr: "Siège", de: "Sitz", pt: "Banco", service: "seats" },
+  wheel: { fr: "Volant", de: "Lenkrad", pt: "Volante", service: "wheel" },
 };
 const matState = { view: "seat", mat: "alcantara", color: "noir", thread: "rouge" };
 let matNear = false; // the seat/wheel scene is only built when the section approaches the viewport
@@ -521,7 +684,7 @@ function seatSvg(id, look) {
 
 function finishText(s = matState) {
   const m = MATS.find((x) => x.id === s.mat);
-  return `${OBJECTS[s.view][lang]} · ${m[lang].name} · ${COLORS[s.color][lang]} · ${lang === "de" ? "Naht" : "fil"} ${THREADS[s.thread][lang]}`;
+  return `${OBJECTS[s.view][lang]} · ${m[lang].name} · ${COLORS[s.color][lang]} · ${{ fr: "fil", de: "Naht", pt: "linha" }[lang]} ${THREADS[s.thread][lang]}`;
 }
 
 /* the configurator choice travels with the lead (hidden "finish" field in step 2) */
@@ -643,36 +806,42 @@ const WHEELS = [
 ];
 const WC_BRANDS = [{ id: "audi", label: "Audi" }, { id: "bmw", label: "BMW M" }, { id: "amg", label: "Mercedes-AMG" }];
 const WC_MATS = {
-  alc: { fr: "Alcantara", de: "Alcantara",
+  alc: { fr: "Alcantara", de: "Alcantara", pt: "Alcantara",
     dfr: "<b>Alcantara</b> — toucher suédé et grip maximal, le look des volants de course.",
-    dde: "<b>Alcantara</b> — Wildleder-Haptik und maximaler Grip, der Look von Rennlenkrädern." },
-  nappa: { fr: "Cuir lisse", de: "Glattleder",
+    dde: "<b>Alcantara</b> — Wildleder-Haptik und maximaler Grip, der Look von Rennlenkrädern.",
+    dpt: "<b>Alcantara</b> — toque de camurça e aderência máxima, o visual dos volantes de competição." },
+  nappa: { fr: "Cuir lisse", de: "Glattleder", pt: "Pele lisa",
     dfr: "<b>Cuir lisse (nappa)</b> — toucher doux, finition premium comme d'origine, facile à entretenir.",
-    dde: "<b>Glattleder (Nappa)</b> — weiche Haptik, Premium-Finish wie ab Werk, pflegeleicht." },
-  perf: { fr: "Cuir perforé", de: "Lochleder",
+    dde: "<b>Glattleder (Nappa)</b> — weiche Haptik, Premium-Finish wie ab Werk, pflegeleicht.",
+    dpt: "<b>Pele lisa (napa)</b> — toque macio, acabamento premium como de origem, fácil de manter." },
+  perf: { fr: "Cuir perforé", de: "Lochleder", pt: "Pele perfurada",
     dfr: "<b>Cuir perforé</b> — micro-perforations sur les zones de prise : meilleure accroche, mains au sec.",
-    dde: "<b>Lochleder</b> — Mikroperforation in den Griffzonen: mehr Grip, trockene Hände." },
-  carb: { fr: "Carbone mat", de: "Carbon matt",
+    dde: "<b>Lochleder</b> — Mikroperforation in den Griffzonen: mehr Grip, trockene Hände.",
+    dpt: "<b>Pele perfurada</b> — microperfurações nas zonas de pega: mais aderência, mãos secas." },
+  carb: { fr: "Carbone mat", de: "Carbon matt", pt: "Carbono mate",
     dfr: "<b>Carbone mat</b> — inserts en fibre de carbone au fini satiné, look course discret.",
-    dde: "<b>Carbon matt</b> — Carbon-Einsätze mit seidenmattem Finish, dezenter Rennsport-Look." },
-  carbg: { fr: "Carbone brillant", de: "Carbon glänzend",
+    dde: "<b>Carbon matt</b> — Carbon-Einsätze mit seidenmattem Finish, dezenter Rennsport-Look.",
+    dpt: "<b>Carbono mate</b> — inserções em fibra de carbono com acabamento acetinado, visual de competição discreto." },
+  carbg: { fr: "Carbone brillant", de: "Carbon glänzend", pt: "Carbono brilhante",
     dfr: "<b>Carbone brillant</b> — inserts en fibre de carbone vernie, effet miroir.",
-    dde: "<b>Carbon glänzend</b> — lackierte Carbon-Einsätze mit Spiegeleffekt." },
+    dde: "<b>Carbon glänzend</b> — lackierte Carbon-Einsätze mit Spiegeleffekt.",
+    dpt: "<b>Carbono brilhante</b> — inserções em fibra de carbono envernizada, efeito espelho." },
 };
 const WC_COLOR_NAMES = {
-  noir: { fr: "noir", de: "schwarz" }, anthracite: { fr: "anthracite", de: "anthrazit" }, gris: { fr: "gris", de: "grau" },
-  rouge: { fr: "rouge", de: "rot" }, blanc: { fr: "blanc", de: "weiss" },
+  noir: { fr: "noir", de: "schwarz", pt: "preto" }, anthracite: { fr: "anthracite", de: "anthrazit", pt: "antracite" },
+  gris: { fr: "gris", de: "grau", pt: "cinzento" }, rouge: { fr: "rouge", de: "rot", pt: "vermelho" }, blanc: { fr: "blanc", de: "weiss", pt: "branco" },
 };
 const WC_TXT = {
   fr: { wheel: "Volant", tb: "Haut & bas", sides: "Côtés" },
   de: { wheel: "Lenkrad", tb: "Oben & unten", sides: "Seiten" },
+  pt: { wheel: "Volante", tb: "Em cima & em baixo", sides: "Laterais" },
 };
 const WC = { brand: "bmw", tb: "bmw-6", sides: "bmw-6", zone: "sides" };
 const wcStage = $("#wc-stage");
 let wcReady = false;
 const wct = (k) => WC_TXT[lang][k];
 const wheelOf = (id) => WHEELS.find((x) => x.id === id);
-const finishName = ([m, c]) => `${WC_MATS[m][lang]} ${WC_COLOR_NAMES[c][lang]}`;
+const finishName = ([m, c]) => `${WC_MATS[m][lang]}${lang === "pt" ? " · " : " "}${WC_COLOR_NAMES[c][lang]}`;
 
 function wcFinishText(s) {
   const b = WC_BRANDS.find((x) => x.brand === s.brand || x.id === s.brand).label;

@@ -152,7 +152,7 @@ async function apiEvent(req, res) {
   const visitor = crypto.createHash("sha256").update(clientIp(req) + ua + (await secret())).digest("hex").slice(0, 16);
   await q(`INSERT INTO events (day, sid, type, source, medium, campaign, content, lang, referrer, device, visitor)
            VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11) ON CONFLICT (sid, type) DO NOTHING`,
-    [zurichDay(), sid, type, a.source, a.medium, a.campaign, a.content, oneOf(body.lang, ["fr", "de"]), a.referrer, device, visitor]);
+    [zurichDay(), sid, type, a.source, a.medium, a.campaign, a.content, oneOf(body.lang, ["fr", "de", "pt"]), a.referrer, device, visitor]);
   send(res, 200, { ok: true }, cors(req));
 }
 
@@ -173,7 +173,7 @@ async function apiLead(req, res) {
     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17) RETURNING *`,
     [zurichDay(), str(body.sid, 40), name, phone, JSON.stringify(services), str(body.car, 80),
      oneOf(body.material, MATERIALS), str(body.finish, 160), str(body.discount, 40), oneOf(body.contact, CONTACTS),
-     oneOf(body.lang, ["fr", "de"]), a.source, a.medium, a.campaign, a.content, a.referrer, spam ? "spam" : "new"]);
+     oneOf(body.lang, ["fr", "de", "pt"]), a.source, a.medium, a.campaign, a.content, a.referrer, spam ? "spam" : "new"]);
   await q("INSERT INTO activity (lead_id, kind) VALUES ($1, 'created')", [lead.id]);
   if (!spam) await notify(lead);
   send(res, 200, { ok: true }, cors(req));

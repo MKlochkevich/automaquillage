@@ -127,6 +127,14 @@ button { font: inherit; color: inherit; }
 .lang { display: flex; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, .08); border: 1px solid var(--line); }
 .lang button { border: 0; background: none; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: .08em; cursor: pointer; color: var(--muted); }
 .lang button.is-active { background: #fff; color: #000; }
+/* a hint of the flag: a small round flag before the code + a faint flag tint behind it */
+.lang button { display: inline-flex; align-items: center; gap: 6px; background: linear-gradient(rgba(14, 16, 18, .82), rgba(14, 16, 18, .82)), var(--flag); }
+.lang button::before { content: ""; flex: none; width: 13px; height: 13px; border-radius: 50%; background: var(--flag); box-shadow: 0 0 0 1px rgba(255, 255, 255, .28); }
+.lang button.is-active { background: #fff; }
+.lang button[data-lang="fr"] { --flag: linear-gradient(90deg, #0055a4 0 33.4%, #fff 0 66.6%, #ef4135 0); }
+.lang button[data-lang="de"] { --flag: linear-gradient(#111 0 33.4%, #dd0000 0 66.6%, #ffce00 0); }
+.lang button[data-lang="pt"] { --flag: linear-gradient(90deg, #046a38 0 40%, #da291c 0); }
+.lang { gap: 2px; }
 
 /* ---------- scroll story ---------- */
 .story { position: relative; height: 520vh; }
@@ -622,8 +630,14 @@ button { font: inherit; color: inherit; }
   .mobile-bar { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(16, 18, 20, .97); }
   .btn-ghost, .shot::after, .mat-views, .mat-chip { backdrop-filter: none; -webkit-backdrop-filter: none; }
   /* comfortable tap targets (>= 44 px) */
-  .lang button { padding: 10px 14px; }
+  .lang button { padding: 10px 11px; gap: 5px; }
   .swatches-sm button { width: 36px; height: 36px; }
   .mat-tabs button { padding: 11px 15px; }
   .faq summary { padding-top: 20px; padding-bottom: 20px; }
+}
+
+/* narrow phones: three language buttons + the wordmark don't fit — keep the car mark only */
+@media (max-width: 420px) {
+  .topbar .logo .logo-word { display: none; }
+  .topbar .logo .logo-mark { height: 24px; }
 }
