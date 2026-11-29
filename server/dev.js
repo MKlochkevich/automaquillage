@@ -6,9 +6,20 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-for (const line of fs.existsSync(path.join(ROOT, ".env")) ? fs.readFileSync(path.join(ROOT, ".env"), "utf8").split("\n") : []) {
-  const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);
-  if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
+const ENV_FILE = path.join(ROOT, ".env");
+const shellEnv = new Set(Object.keys(process.env)); // variables set in the shell win over .env
+function loadEnv() {
+  for (const line of fs.existsSync(ENV_FILE) ? fs.readFileSync(ENV_FILE, "utf8").split("\n") : []) {
+    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);
+    if (m && !shellEnv.has(m[1])) process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
+  }
+}
+loadEnv();
+// edits to .env (e.g. a new CRM_PASSWORD) apply immediately, no restart needed
+// (DATABASE_URL is the exception: the DB pool is created once, restart after changing it)
+if (fs.existsSync(ENV_FILE)) {
+  let t;
+  fs.watch(ENV_FILE, () => { clearTimeout(t); t = setTimeout(() => { loadEnv(); console.log(".env reloaded"); }, 150); });
 }
 const { default: handle } = await import("../api/_lib/app.js");
 
