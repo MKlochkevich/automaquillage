@@ -1,0 +1,15 @@
+{
+  "name": "automaquillage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automaquillage.ch — landing page (FR/DE) + mini-CRM. Static site + Vercel functions + Supabase Postgres.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node server/dev.js",
+    "db:schema": "node server/apply-schema.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

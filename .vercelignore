@@ -1,0 +1,11 @@
+# only the website is published; sources, tools and secrets stay out of the deployment
+content/
+tools/
+server/
+supabase/
+images/volane/
+crm/data/
+README.md
+ScreenRecording_*
+Screenshot*
+.env*

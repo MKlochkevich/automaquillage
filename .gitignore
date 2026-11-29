@@ -1,0 +1,15 @@
+# secrets & local data — never commit
+.env
+.env.*
+!.env.example
+crm/data/
+.vercel/
+
+# tooling
+node_modules/
+.DS_Store
+
+# not ours to publish: a third-party Instagram reel (design reference) and personal screenshots
+ScreenRecording_*.MP4
+content/Screenshot-2024-08-23-*
+content/Screenshot-2024-09-17-*
