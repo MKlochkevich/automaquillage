@@ -23,7 +23,7 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@1,100..125,700..900&amp;family=DM+Sans:opsz,wght@9..40,400..800&amp;display=swap"></noscript>
   <link rel="preload" as="image" type="image/webp" imagesrcset="images/hero-before-720.webp 720w, images/hero-before-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
   <link rel="preload" as="image" type="image/webp" imagesrcset="images/hero-after-720.webp 720w, images/hero-after-1280.webp 1280w" imagesizes="100vw">
-  <link rel="stylesheet" href="styles.css?v=31">
+  <link rel="stylesheet" href="styles.css?v=33">
 </head>
 <body>
 
@@ -350,7 +350,7 @@
     </h2>
     <p class="lead reveal" data-i18n="wc.lead">Choisissez la marque et un modèle, puis combinez les finitions : le haut &amp; bas d'un volant, les côtés d'un autre.</p>
 
-    <div class="wc-grid">
+    <div class="wc-grid" id="wc-grid" data-tab="model">
       <div class="wc-preview">
         <!-- real photo pixels only: the wheel photo + (optionally) the side zones cut out of another photo -->
         <div class="wc-stage" id="wc-stage">
@@ -363,6 +363,12 @@
 
       <div class="wc-panel">
         <div class="wc-brands" id="wc-brands" role="radiogroup" aria-label="Marque"></div>
+        <!-- phones: one strip at a time, switched by these tabs (hidden on desktop) -->
+        <div class="wc-tabs" id="wc-tabs" role="tablist">
+          <button type="button" role="tab" data-tab="model" aria-selected="true" data-i18n="wc.tab.model">Modèle</button>
+          <button type="button" role="tab" data-tab="tb" aria-selected="false" data-i18n="wc.tab.tb">Haut &amp; bas</button>
+          <button type="button" role="tab" data-tab="sides" aria-selected="false" data-i18n="wc.tab.sides">Côtés</button>
+        </div>
 
         <div class="wc-zone">
           <p class="wc-label"><b data-i18n="wc.tb">Haut &amp; bas</b> · <span id="wc-tb-name"></span></p>
@@ -377,10 +383,10 @@
 
         <div class="wc-buy">
           <div>
-            <p class="wc-price"><b id="wc-price">599 CHF</b> <span data-i18n="wc.fixed">prix fixe</span></p>
+            <p class="wc-price"><b id="wc-price">599 CHF</b> <span class="wc-fixed" data-i18n="wc.fixed">prix fixe</span></p>
             <p class="wc-combo" data-i18n="wc.combo">−15 % sur chaque élément ajouté (sièges, ciel de toit…)</p>
           </div>
-          <a href="#devis" class="btn btn-accent" id="wc-cta"><span data-i18n="wc.cta">Commander ce volant</span> →</a>
+          <a href="#devis" class="btn btn-accent" id="wc-cta"><span class="cta-long" data-i18n="wc.cta">Commander ce volant</span><span class="cta-short" data-i18n="wc.cta.short">Commander</span> →</a>
         </div>
         <p class="wc-note" data-i18n="wc.note">Nous retravaillons votre volant d'origine. Les marques et logos appartiennent à leurs propriétaires ; Automaquillage n'est affilié à aucun constructeur. Rendu indicatif.</p>
       </div>
@@ -488,6 +494,6 @@
   <a href="#devis" class="btn btn-accent mb-cta" data-i18n="nav.cta">Devis gratuit</a>
 </div>
 
-<script src="app.js?v=30" defer></script>
+<script src="app.js?v=34" defer></script>
 </body>
 </html>

@@ -139,6 +139,10 @@ const DE = {
   "ft.tag": "Premium-Autosattlerei · Handarbeit aus der Schweiz.",
   "social.title": "Folgen Sie unseren Arbeiten",
   "wc.eyebrow": "Lenkrad-Konfigurator",
+  "wc.tab.model": "Modell",
+  "wc.cta.short": "Bestellen",
+  "wc.tab.tb": "Oben & unten",
+  "wc.tab.sides": "Seiten",
   "wc.l1": "Ihr Lenkrad.",
   "wc.l2": "Ihre Farben.",
   "wc.lead": "Wählen Sie die Marke und ein Modell und kombinieren Sie die Ausführungen: oben & unten von einem Lenkrad, die Seiten von einem anderen.",
@@ -279,6 +283,10 @@ const PT = {
   "ft.tag": "Estofador automóvel premium · feito à mão na Suíça.",
   "social.title": "Siga os nossos trabalhos",
   "wc.eyebrow": "Configurador de volante",
+  "wc.tab.model": "Modelo",
+  "wc.cta.short": "Encomendar",
+  "wc.tab.tb": "Cima & baixo",
+  "wc.tab.sides": "Laterais",
   "wc.l1": "O seu volante.",
   "wc.l2": "As suas cores.",
   "wc.lead": "Escolha a marca e um modelo e combine os acabamentos: em cima e em baixo de um volante, as laterais de outro.",
@@ -496,7 +504,8 @@ async function initMap() {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(m);
 
-  const towns = TOWNS.map((tw) => {
+  const phone = matchMedia("(max-width: 640px)").matches;
+  const towns = phone ? [] : TOWNS.map((tw) => {
     L.polyline([home, [tw.lat, tw.lng]], { color: "#7ee0cf", weight: 1, opacity: 0.45, dashArray: "2 7", interactive: false }).addTo(m);
     const mk = L.marker([tw.lat, tw.lng], { icon: L.divIcon({ className: "", html: '<div class="city-dot"></div>', iconSize: [8, 8] }), keyboard: false, interactive: false }).addTo(m);
     mk.bindTooltip("", { permanent: true, direction: "right", className: "city-tip", offset: [6, 0] });
@@ -509,10 +518,10 @@ async function initMap() {
   }).addTo(m);
   pin.on("click", () => window.open($("#route-google").href, "_blank", "noopener"));
 
-  const mobile = () => matchMedia("(max-width: 640px)").matches;
   function fit() {
+    if (phone) return m.setView([home[0] + 0.004, home[1] + 0.085], 11); // a little off-centre so the label fits on the right
     const card = $(".map-card");
-    const left = mobile() ? 30 : card.offsetLeft + card.offsetWidth + 40;
+    const left = card.offsetLeft + card.offsetWidth + 40;
     m.fitBounds([home, ...TOWNS.map((tw) => [tw.lat, tw.lng])], { paddingTopLeft: [left, 70], paddingBottomRight: [60, 70] });
   }
   fit();
@@ -895,6 +904,12 @@ $("#wc-brands").addEventListener("click", (e) => {
   const b = e.target.closest("[data-brand]");
   if (b) wcPick(WHEELS.find((x) => x.brand === b.dataset.brand).id);
 });
+$("#wc-tabs").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-tab]");
+  if (!b) return;
+  $("#wc-grid").dataset.tab = b.dataset.tab;
+  $$("#wc-tabs [data-tab]").forEach((x) => x.setAttribute("aria-selected", x === b));
+});
 $("#wc-thumbs").addEventListener("click", (e) => { const b = e.target.closest("[data-wheel]"); if (b) wcPick(b.dataset.wheel); });
 $$(".wc-pieces").forEach((box) => box.addEventListener("click", (e) => {
   const b = e.target.closest("[data-piece]");
@@ -1036,9 +1051,14 @@ new IntersectionObserver(([e]) => {
   video.play().catch(() => {});
 }, { threshold: 0.3 }).observe(video);
 
+// the floating WhatsApp button steps aside while the quote form or the wheel configurator is on screen
 const bar = $(".mobile-bar");
-new IntersectionObserver(([e]) => bar.classList.toggle("hidden", e.isIntersecting), { threshold: 0.2 })
-  .observe($("#devis"));
+const barBlockers = new Set();
+const barIo = new IntersectionObserver((es) => {
+  es.forEach((e) => (e.isIntersecting ? barBlockers.add(e.target) : barBlockers.delete(e.target)));
+  bar.classList.toggle("hidden", barBlockers.size > 0);
+}, { threshold: 0.2 });
+["#devis", "#volant"].forEach((sel) => barIo.observe($(sel)));
 
 /* =========================================================
    Booking form (3 steps)
