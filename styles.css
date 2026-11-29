@@ -640,5 +640,20 @@ button { font: inherit; color: inherit; }
 @media (max-width: 420px) {
   .topbar .logo { flex-direction: column; align-items: center; gap: 4px; }
   .topbar .logo .logo-mark { height: 20px; }
-  .topbar .logo .logo-word { height: 15px; }
+  .topbar .logo .logo-word { height: 22px; }
+}
+
+/* ---------- phones: give the screen to the content ---------- */
+@media (max-width: 640px) {
+  /* header slides away while scrolling down, comes back on scroll up (class set in app.js) */
+  .topbar { transition: transform .35s ease, background .3s ease; }
+  .topbar.away { transform: translateY(-110%); }
+  /* only a floating WhatsApp button in the corner instead of the full-width bar */
+  .mobile-bar { left: auto; right: 14px; bottom: max(14px, env(safe-area-inset-bottom)); padding: 0; gap: 0; background: none; border: 0; border-radius: 50%; }
+  .mobile-bar .mb-cta { display: none; }
+  .mb-wa { width: 58px; height: 58px; box-shadow: 0 10px 28px rgba(0, 0, 0, .45), 0 0 0 4px rgba(37, 211, 102, .18); }
+  .mb-wa svg { width: 30px; height: 30px; }
+  .dots { bottom: 28px; }
+  .scroll-hint { left: 50%; right: auto; transform: translateX(-50%); bottom: 18px; }
+  .footer { padding-bottom: 96px; }
 }

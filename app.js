@@ -1005,7 +1005,14 @@ function onScroll() {
   if (target > 0.02) loadStoryImages();
   if (!ticking && target !== current) { ticking = true; requestAnimationFrame(loop); }
   topbar.classList.toggle("scrolled", scrollY > 40);
+  // phones: hide the header while scrolling down, show it again on the way up
+  const dy = scrollY - lastScrollY;
+  if (Math.abs(dy) > 6) {
+    topbar.classList.toggle("away", dy > 0 && scrollY > 120);
+    lastScrollY = scrollY;
+  }
 }
+let lastScrollY = 0;
 addEventListener("scroll", onScroll, { passive: true });
 addEventListener("resize", onScroll);
 
