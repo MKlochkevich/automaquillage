@@ -518,13 +518,13 @@ button { font: inherit; color: inherit; }
 .route-btns { display: flex; flex-wrap: wrap; gap: 8px; }
 .near { list-style: none; margin: 26px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 16px; font-size: 13px; color: var(--muted); }
 .near b { display: block; color: var(--text); font-weight: 800; font-size: 14px; }
-.dark-tiles { filter: invert(1) hue-rotate(180deg) grayscale(.9) brightness(.6) contrast(1.2); }
+.dark-tiles { filter: invert(1) hue-rotate(180deg) grayscale(.9) brightness(.66) contrast(1.15); }
 .leaflet-container { background: #0b0c0e !important; font-family: var(--font) !important; }
 .leaflet-control-attribution { background: rgba(8, 9, 10, .7) !important; color: var(--muted) !important; font-size: 10px !important; }
 .leaflet-control-attribution a { color: #cfd4d6 !important; }
 .leaflet-bar a { background: #15181b !important; color: var(--text) !important; border-color: var(--line) !important; }
 .pin { position: relative; width: 48px; height: 48px; }
-.pin i { position: absolute; inset: 0; border-radius: 50%; background: #0b0b0c url(images/logo-mark.svg?v=3) center / 74% no-repeat; border: 1.5px solid var(--accent); box-shadow: 0 0 0 4px rgba(8, 9, 10, .7), 0 0 30px 6px rgba(126, 224, 207, .35); }
+.pin i { position: absolute; inset: 0; border-radius: 50%; background: #0b0b0c url(images/logo-mark.svg?v=3) center 54% / 84% no-repeat; border: 1.5px solid var(--accent); box-shadow: 0 0 0 4px rgba(8, 9, 10, .7), 0 0 30px 6px rgba(126, 224, 207, .35); }
 .pin::before, .pin::after { content: ""; position: absolute; inset: -14px; border-radius: 50%; border: 1px solid var(--accent); animation: ping 2.6s ease-out infinite; }
 .pin::after { animation-delay: 1.3s; }
 @keyframes ping { from { transform: scale(.2); opacity: 1; } to { transform: scale(2.2); opacity: 0; } }

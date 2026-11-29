@@ -490,8 +490,9 @@ async function initMap() {
   const home = [CONFIG.lat, CONFIG.lng];
   const m = L.map("map", { zoomControl: false, scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false });
   L.control.zoom({ position: "bottomright" }).addTo(m);
+  // detectRetina: on phones / retina screens load one zoom level deeper at half size -> sharp map instead of blurry 256 px tiles
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19, className: "dark-tiles",
+    maxZoom: 19, className: "dark-tiles", detectRetina: true,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(m);
 
